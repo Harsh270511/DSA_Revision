@@ -1,4 +1,4 @@
-package Strings;
+
 
 public class stdChnlg2 {
   public static void main(String[] args) {

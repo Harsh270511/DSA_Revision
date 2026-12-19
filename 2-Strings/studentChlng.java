@@ -1,4 +1,3 @@
-package Strings;
 
 public class studentChlng {
   public static void main(String[] args) {

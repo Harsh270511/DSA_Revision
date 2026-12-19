@@ -1,4 +1,4 @@
-package Strings;
+
 
 public class stdChlng3 {
   public static void main(String[] args) {
