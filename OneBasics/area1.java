@@ -12,8 +12,8 @@ public class area1 {
     System.out.println(area);
 
 
-    byte b=12;
-    Short ss=10;
+    // byte b=12;
+    // Short ss=10;
     // b=(byte)ss;
 
   }
