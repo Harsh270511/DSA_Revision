@@ -1,4 +1,4 @@
-package NineInheritance;
+package NineInheritanceJava;
 
 class Circle{
   public double radius;

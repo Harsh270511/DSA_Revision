@@ -18,7 +18,7 @@ class calRectangle{
     return false;
   }
 }
-public class rectangle {
+public class rectangle1 {
 
   public static void main(String[] args) {
     calRectangle r= new calRectangle();

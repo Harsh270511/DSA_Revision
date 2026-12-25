@@ -1,4 +1,4 @@
-package NineInheritance;
+package NineInheritanceJava;
 
 class Account1{
   private String accno;
